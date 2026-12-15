@@ -7,8 +7,8 @@ import java.sql.Statement;
 
 public class ConexionDB {
     private static final String URL = "jdbc:oracle:thin:@//localhost:1521/xepdb1";
-    private static final String USER = "SUPERMAX";
-    private static final String PASSWORD = "Supermax.123";
+    private static final String USER = "SYSTEM";
+    private static final String PASSWORD = "Informatica.26";
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
