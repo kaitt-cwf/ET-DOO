@@ -1,3 +1,5 @@
+AQUI AGREGUE EL CAMBIO DE LAS CREDENCIALES DE BASE DE DATOS
+
 # SuperMax Chord — Sistema de Gestión de Instrumentos Musicales
 
 Aplicación de escritorio desarrollada en **Java 21 / JavaFX** bajo el patrón arquitectónico **MVC + Repository + DAO**, conectada a **Oracle Database**. Permite administrar el inventario de una tienda de instrumentos musicales, gestionando atributos comunes y específicos según cada categoría de producto.
